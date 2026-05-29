@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiendas BLU</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#050816;
+            color:white;
+        }
+
+        header{
+            min-height:100vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+            background:linear-gradient(to bottom,#050816,#091c3b);
+        }
+
+        .logo{
+            width:220px;
+            border-radius:20px;
+            margin-bottom:20px;
+            box-shadow:0 0 25px #00e5ff;
+        }
+
+        h1{
+            font-size:70px;
+            color:#00e5ff;
+            text-shadow:0 0 20px #00e5ff;
+            margin-bottom:15px;
+        }
+
+        .texto{
+            font-size:24px;
+            margin-bottom:30px;
+        }
+
+        .boton{
+            background:#00e5ff;
+            color:#000;
+            padding:15px 40px;
+            border:none;
+            border-radius:40px;
+            font-size:20px;
+            cursor:pointer;
+            transition:0.3s;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .boton:hover{
+            background:white;
+            transform:scale(1.05);
+        }
+
+        section{
+            padding:70px 20px;
+            text-align:center;
+        }
+
+        h2{
+            font-size:45px;
+            color:#00e5ff;
+            margin-bottom:40px;
+        }
+
+        .contenedor{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        .card{
+            background:#0d1b36;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 0 15px rgba(0,229,255,0.4);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card h3{
+            color:#00e5ff;
+            margin-bottom:15px;
+            font-size:28px;
+        }
+
+        .card p{
+            font-size:18px;
+            line-height:1.5;
+        }
+
+        .ubicacion{
+            background:#08111f;
+        }
+
+        iframe{
+            width:90%;
+            height:400px;
+            border:none;
+            border-radius:20px;
+            margin-top:20px;
+            box-shadow:0 0 20px #00e5ff;
+        }
+
+        footer{
+            background:#000;
+            text-align:center;
+            padding:20px;
+            color:#aaa;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <!-- LOGO -->
+        <img src="1000185560.jpg" alt="Logo Tiendas BLU" class="logo">
+
+        <h1>TIENDAS BLU</h1>
+
+        <p class="texto">
+            Calidad, atención y los mejores productos cerca de ti.
+        </p>
+
+        <a href="#servicios" class="boton">
+            Conocer más
+        </a>
+
+    </header>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+
+        <h2>Nuestros Productos</h2>
+
+        <div class="contenedor">
+
+            <div class="card">
+                <h3>🧀 Cremería</h3>
+                <p>
+                    Leche, queso, crema, yogurt y productos frescos para tu hogar.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>💊 Medicamentos</h3>
+                <p>
+                    Medicinas básicas y productos para el cuidado de la salud.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🔨 Ferretería</h3>
+                <p>
+                    Herramientas, tornillos, focos y artículos para el hogar.
+                </p>
+            </div>
